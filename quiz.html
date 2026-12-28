@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quiz Web – HTML, CSS, JavaScript</title>
+  <!-- Une seule feuille CSS externe pour tout le site -->
+  <link rel="stylesheet" href="css/style.css">
+  <!-- Script externe : toute la logique du quiz est dans js/quiz.js -->
+  <script src="js/quiz.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>Mohamed Islem Khssiba</h1>
+    <p>Étudiant en 1ère année Génie Informatique – IIT, Sfax (Tunisie)</p>
+    <nav>
+    <ul>
+      <li><a href="index.html">Accueil</a></li>
+      <li><a href="parcours.html">Parcours académique</a></li>
+      <li><a href="quiz.html" class="active">Quiz</a></li>
+    </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h2>Quiz : HTML, CSS et JavaScript</h2>
+      <p>Répondez aux <strong>12 questions</strong> puis cliquez sur « Valider ».
+      Les questions 11 et 12 acceptent plusieurs réponses.</p>
+    </section>
+
+    <form id="quiz">
+      <fieldset id="fq1">
+        <legend>Question 1 : Que signifie l'abréviation HTML ?</legend>
+        <label><input type="radio" name="q1" value="a"> HyperText Markup Language</label>
+        <label><input type="radio" name="q1" value="b"> High Tech Modern Language</label>
+        <label><input type="radio" name="q1" value="c"> Hyperlink and Text Management Language</label>
+      </fieldset>
+
+      <fieldset id="fq2">
+        <legend>Question 2 : Quelle balise sémantique HTML5 sert à définir le menu de navigation ?</legend>
+        <label><input type="radio" name="q2" value="a"> &lt;footer&gt;</label>
+        <label><input type="radio" name="q2" value="b"> &lt;aside&gt;</label>
+        <label><input type="radio" name="q2" value="c"> &lt;nav&gt;</label>
+        <label><input type="radio" name="q2" value="d"> &lt;section&gt;</label>
+      </fieldset>
+
+      <fieldset id="fq3">
+        <legend>Question 3 : Quel attribut de la balise &lt;img&gt; définit le texte alternatif de l'image ?</legend>
+        <label><input type="radio" name="q3" value="a"> src</label>
+        <label><input type="radio" name="q3" value="b"> alt</label>
+        <label><input type="radio" name="q3" value="c"> title</label>
+      </fieldset>
+
+      <fieldset id="fq4">
+        <legend>Question 4 : Quelle balise représente le titre de plus haut niveau dans une page ?</legend>
+        <label><input type="radio" name="q4" value="a"> &lt;title&gt;</label>
+        <label><input type="radio" name="q4" value="b"> &lt;h6&gt;</label>
+        <label><input type="radio" name="q4" value="c"> &lt;h1&gt;</label>
+        <label><input type="radio" name="q4" value="d"> &lt;header&gt;</label>
+      </fieldset>
+
+      <fieldset id="fq5">
+        <legend>Question 5 : Quelle est la méthode la plus recommandée pour écrire du CSS ?</legend>
+        <label><input type="radio" name="q5" value="a"> Dans l'attribut style de chaque balise</label>
+        <label><input type="radio" name="q5" value="b"> Dans un fichier .css externe</label>
+        <label><input type="radio" name="q5" value="c"> Dans la balise &lt;body&gt;</label>
+      </fieldset>
+
+      <fieldset id="fq6">
+        <legend>Question 6 : Quel sélecteur CSS cible les éléments ayant la classe « menu » ?</legend>
+        <label><input type="radio" name="q6" value="a"> #menu</label>
+        <label><input type="radio" name="q6" value="b"> menu</label>
+        <label><input type="radio" name="q6" value="c"> .menu</label>
+        <label><input type="radio" name="q6" value="d"> *menu</label>
+      </fieldset>
+
+      <fieldset id="fq7">
+        <legend>Question 7 : Quelle propriété CSS change la couleur d'arrière-plan d'un élément ?</legend>
+        <label><input type="radio" name="q7" value="a"> background-color</label>
+        <label><input type="radio" name="q7" value="b"> bgcolor</label>
+        <label><input type="radio" name="q7" value="c"> color</label>
+        <label><input type="radio" name="q7" value="d"> font-background</label>
+      </fieldset>
+
+      <fieldset id="fq8">
+        <legend>Question 8 : Quel mot-clé JavaScript déclare une variable à portée de bloc ?</legend>
+        <label><input type="radio" name="q8" value="a"> var</label>
+        <label><input type="radio" name="q8" value="b"> int</label>
+        <label><input type="radio" name="q8" value="c"> let</label>
+        <label><input type="radio" name="q8" value="d"> dim</label>
+      </fieldset>
+
+      <fieldset id="fq9">
+        <legend>Question 9 : Quelle méthode JavaScript retourne un élément à partir de son id ?</legend>
+        <label><input type="radio" name="q9" value="a"> document.getId()</label>
+        <label><input type="radio" name="q9" value="b"> document.getElementsById()</label>
+        <label><input type="radio" name="q9" value="c"> document.selectById()</label>
+        <label><input type="radio" name="q9" value="d"> document.getElementById()</label>
+      </fieldset>
+
+      <fieldset id="fq10">
+        <legend>Question 10 : Quel est le résultat de l'expression JavaScript  "5" + "3"  ?</legend>
+        <label><input type="radio" name="q10" value="a"> 8</label>
+        <label><input type="radio" name="q10" value="b"> "53"</label>
+        <label><input type="radio" name="q10" value="c"> Une erreur</label>
+        <label><input type="radio" name="q10" value="d"> undefined</label>
+      </fieldset>
+
+      <fieldset id="fq11">
+        <legend>Question 11 : Quelles balises suivantes sont des balises sémantiques HTML5 ? (plusieurs réponses)</legend>
+        <label><input type="checkbox" name="q11" value="a"> &lt;header&gt;</label>
+        <label><input type="checkbox" name="q11" value="b"> &lt;div&gt;</label>
+        <label><input type="checkbox" name="q11" value="c"> &lt;footer&gt;</label>
+        <label><input type="checkbox" name="q11" value="d"> &lt;span&gt;</label>
+      </fieldset>
+
+      <fieldset id="fq12">
+        <legend>Question 12 : Lesquels sont des événements JavaScript ? (plusieurs réponses)</legend>
+        <label><input type="checkbox" name="q12" value="a"> click</label>
+        <label><input type="checkbox" name="q12" value="b"> border</label>
+        <label><input type="checkbox" name="q12" value="c"> mouseover</label>
+        <label><input type="checkbox" name="q12" value="d"> padding</label>
+      </fieldset>
+
+      <p>
+        <button type="button" id="btnValider">Valider</button>
+        <button type="reset" id="btnRecommencer">Recommencer</button>
+      </p>
+    </form>
+
+    <!-- Zone de résultat : cachée tant que le visiteur n'a pas validé -->
+    <section id="resultat" hidden>
+      <h2>Votre résultat</h2>
+      <p id="note"></p>
+      <p id="appreciation"></p>
+      <h3>Correction détaillée</h3>
+      <ol id="corrections"></ol>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Mohamed Islem Khssiba – Institut International de Technologie (IIT)</p>
+  </footer>
+</body>
+</html>

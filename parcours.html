@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Parcours académique</title>
+  <!-- Une seule feuille CSS externe pour tout le site -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <h1>Mohamed Islem Khssiba</h1>
+    <p>Étudiant en 1ère année Génie Informatique – IIT, Sfax (Tunisie)</p>
+    <nav>
+    <ul>
+      <li><a href="index.html">Accueil</a></li>
+      <li><a href="parcours.html" class="active">Parcours académique</a></li>
+      <li><a href="quiz.html">Quiz</a></li>
+    </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h2>Mon parcours académique</h2>
+      <p>Voici, étape par étape, ma formation de 2022 à aujourd'hui.</p>
+    </section>
+
+    <!-- Timeline : une liste ordonnée <ol>, chaque étape est un <li> contenant un <article> -->
+    <ol class="timeline">
+      <li>
+        <article>
+          <div class="entete">
+            <span class="date">2022</span>
+            <span class="badge obtenu">Obtenu</span>
+          </div>
+          <h3>Baccalauréat en Sciences de l'informatique</h3>
+          <p>Lycée 9 Avril, Sfax. <br>Mention <strong>Assez Bien</strong>.</p>
+          <figure>
+            <img src="images/diplome-bac.jpg" alt="Diplôme du baccalauréat en Sciences de l'informatique">
+            <figcaption>Baccalauréat – Lycée 9 Avril, Sfax (2022)</figcaption>
+          </figure>
+        </article>
+      </li>
+
+      <li class="pause">
+        <article>
+          <div class="entete">
+            <span class="date">2022</span>
+            <span class="badge retrait">Réorientation</span>
+          </div>
+          <h3>ENET'Com</h3>
+          <p>Première inscription universitaire. Après environ deux mois d'études, j'ai effectué un
+          retrait d'inscription afin de me réorienter vers une formation en informatique.</p>
+        </article>
+      </li>
+
+      <li>
+        <article>
+          <div class="entete">
+            <span class="date">2023 – 2026</span>
+            <span class="badge obtenu">Obtenu</span>
+          </div>
+          <h3>Licence en Informatique</h3>
+          <p>ISIMS – Institut Supérieur d'Informatique et de Multimédia de Sfax.<br>
+          Formation : <em>Informatique et Multimédia</em></p>
+          <figure>
+            <img src="images/diplome-licence.jpg" alt="Diplôme de la Licence en Informatique">
+            <figcaption>Licence en Informatique – ISIMS, Sfax (2026)</figcaption>
+          </figure>
+        </article>
+      </li>
+
+      <li class="encours">
+        <article>
+          <div class="entete">
+            <span class="date">Aujourd'hui</span>
+            <span class="badge encours">En cours</span>
+          </div>
+          <h3>Génie Informatique – 1ère année</h3>
+          <p>IIT – Institut International de Technologie, Sfax.
+        </article>
+      </li>
+    </ol>
+
+    <section id="recapitulatif">
+      <h2>Tableau récapitulatif du parcours</h2>
+      <p>Ce tableau présente une synthèse des principales étapes de mon parcours académique.</p>
+      <div class="table-responsive">
+        <table class="table-parcours">
+          <thead>
+            <tr>
+              <th>Période</th>
+              <th>Établissement</th>
+              <th>Formation / Diplôme</th>
+              <th>Statut</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>2022</td>
+              <td>Lycée 9 Avril – Sfax</td>
+              <td>Baccalauréat en Sciences de l’informatique (Assez Bien)</td>
+              <td><span class="badge obtenu">Obtenu</span></td>
+            </tr>
+            <tr>
+              <td>2022</td>
+              <td>ENET’Com – Sfax</td>
+              <td>Première inscription universitaire, suivie d’un retrait pour réorientation</td>
+              <td><span class="badge retrait">Réorientation</span></td>
+            </tr>
+            <tr>
+              <td>2023 – 2026</td>
+              <td>ISIMS – Sfax</td>
+              <td>Licence en Informatique</td>
+              <td><span class="badge obtenu">Obtenu</span></td>
+            </tr>
+            <tr>
+              <td>Aujourd'hui</td>
+              <td>IIT – Sfax</td>
+              <td>Génie Informatique</td>
+              <td><span class="badge encours">En cours</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Mohamed Islem Khssiba – Institut International de Technologie (IIT)</p>
+  </footer>
+</body>
+</html>
